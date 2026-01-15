@@ -1,0 +1,20 @@
+/**
+ * @file version.h.in
+ * @brief 版本信息头文件模板
+ * 
+ * 本文件是CMake模板，在配置时会被渲染为实际的version.h
+ */
+
+#ifndef VERSION_H
+#define VERSION_H
+
+// 项目名称
+#define PROJECT_NAME "@PROJECT_NAME@"
+
+// 项目版本
+#define PROJECT_VERSION "@PROJECT_VERSION@"
+
+// 构建时间
+#define BUILD_TIME "@BUILD_TIME@"
+
+#endif // VERSION_H
